@@ -1,0 +1,21 @@
+# Copy this template and replace [] with a list of deployment entries.
+# Use a unique id for each deployment. Deployments can share a model_alias
+# to serve the same logical model through multiple endpoints.
+# Set the API key through the named environment variable.
+schema_version: 1
+deployments: []
+
+# Example deployment entry under deployments:
+#   - id: example-chat-primary
+#     model_alias: enterprise-chat
+#     adapter: openai-compatible
+#     upstream_model: your-provider-model-id
+#     base_url: https://inference.example.com/v1
+#     api_key_env: INFERENCE_API_KEY
+#     enabled: true
+#     capabilities:
+#       - chat
+#     routing:
+#       priority: 100
+#       timeout_ms: 10000
+#       max_concurrent_requests: 20
